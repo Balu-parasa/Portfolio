@@ -22,6 +22,13 @@
 
 # 🌟 About This Portfolio
 
+This isn't just a portfolio.
+
+It's a reflection of how I approach software engineering.
+
+Every project here started with a question, a challenge, or an idea that pushed me to learn something new. Whether it's building scalable web applications, exploring Artificial Intelligence, or solving algorithmic problems, I enjoy turning ideas into practical software.
+
+Rather than showcasing only finished products, this portfolio represents my growth as a developer—my curiosity, my learning process, and my commitment to writing clean, meaningful code.
 
 ---
 
